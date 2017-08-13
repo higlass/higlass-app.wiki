@@ -12,3 +12,5 @@ Welcome to HiGlassApp's documentation. These pages describes how to use HiGlassA
 | _CMD\|CRTL_ + Z | _Global_ | Undo                                                              |
 | _CMD\|CRTL_ + Y | _Global_ | Redo                                                              |
 | _CMD\|CRTL_ + S | `/app`   | Download view config as JSON                                      |
+| S               | `/app`   | Select mouse _Select_ Tool                                        |
+| Z               | `/app`   | Select mouse _Pan & Zoom_ Tool                                    |
